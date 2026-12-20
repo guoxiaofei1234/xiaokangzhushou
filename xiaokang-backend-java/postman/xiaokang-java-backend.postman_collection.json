@@ -1,0 +1,11 @@
+{
+  "info": {"name": "小康助手 Java 后端验收集", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "variable": [{"key":"baseUrl","value":"http://localhost:5001"}],
+  "item": [
+    {"name":"健康检查","request":{"method":"GET","url":"{{baseUrl}}/api/"}},
+    {"name":"设备合法上报","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\n  \"deviceId\": \"DEV_DEMO\",\n  \"heartRate\": 72,\n  \"bloodOxygen\": 98,\n  \"fallStatus\": 0,\n  \"radarDistance\": 1.2,\n  \"timestamp\": \"2026-11-10T10:00:00\"\n}"},"url":"{{baseUrl}}/api/device/upload"}},
+    {"name":"非法心率类型（应400）","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\"deviceId\":\"DEV_DEMO\",\"heartRate\":\"bad\",\"fallStatus\":0}"},"url":"{{baseUrl}}/api/device/upload"}},
+    {"name":"管理员登录","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\"username\":\"admin\",\"password\":\"admin123\"}"},"url":"{{baseUrl}}/api/admin/login"}},
+    {"name":"未认证告警查询（应401）","request":{"method":"GET","url":"{{baseUrl}}/api/alarm/list"}}
+  ]
+}
