@@ -9,7 +9,7 @@
 
 ## 独立运行
 
-工程默认使用本工程内的 SQLite 数据库和图片目录：
+工程不依赖 Python 或 Flask。默认使用本工程内的 SQLite 数据库和图片目录：
 
 ```powershell
 mvn test package
