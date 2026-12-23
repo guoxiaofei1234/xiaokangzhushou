@@ -16,8 +16,6 @@ desktop.ini
 # ---------- 日志与临时文件 ----------
 *.log
 ~$*
-__pycache__/
-*.pyc
 
 # ---------- 本地环境与工具 ----------
 .docx-env/
@@ -30,34 +28,10 @@ report_render/
 报告配图/
 08244520郭小菲/
 提交说明_郭小菲_08244520.md
-build_academic_writing_report.py
-build_course_report.py
-finallmain.py
-
-# ---------- Python 后端 ----------
-xiaokang-backend/.venv/
-xiaokang-backend/instance/*.db
 
 # ---------- Java 后端 ----------
 xiaokang-backend-java/target/
 xiaokang-backend-java/data/*.db
-xiaokang-backend-java-copy/target/
-
-# ---------- Vue 管理端 ----------
-xiaokang-vue-admin/node_modules/
-xiaokang-vue-admin/dist/
-
-# ---------- Flutter 客户端 ----------
-xiaokang_full/.dart_tool/
-xiaokang_full/build/
-xiaokang_full/.flutter-plugins-dependencies
-xiaokang_full/*.iml
-
-# ---------- 修正补充 ----------
-*.db
 xiaokang-backend-java-copy/
-课程报告AI工程化实施说明.md
-skill-小康助手Java后端规约.md
-xiaokang_full/android/build/
-xiaokang_full/ios/Pods/
+*.db
 **/.gradle/
